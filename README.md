@@ -111,6 +111,7 @@ I'm a Software Engineering student passionate about **Artificial Intelligence, M
 
 <!-- ================= LEARNING ROADMAP ================= -->
 
+
 ## 🚀 My Learning Journey
 
 ```mermaid
@@ -136,7 +137,6 @@ flowchart TD
     style I fill:#C7E2FF,stroke:#174A7E,color:#174A7E
 ```
 
----
 
 <!-- ================= PROJECTS ================= -->
 
@@ -194,13 +194,13 @@ An end-to-end Machine Learning application for predicting used car prices.
 ## 🔄 How I Build AI Applications
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["Problem Identification"] --> B["Data Collection"]
     B --> C["Data Preprocessing"]
     C --> D["Model Training"]
     D --> E["Model Evaluation"]
-    E --> F["API / Application Development"]
-    F --> G["Deployment"]
+    E --> F["Application Development"]
+    F --> G["Testing & Deployment"]
 
     style A fill:#EAF4FF,stroke:#2878B5,color:#174A7E
     style B fill:#EAF4FF,stroke:#2878B5,color:#174A7E
@@ -211,7 +211,6 @@ flowchart LR
     style G fill:#C7E2FF,stroke:#174A7E,color:#174A7E
 ```
 
----
 
 <!-- ================= GITHUB STATS ================= -->
 
