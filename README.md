@@ -108,46 +108,17 @@ I'm a Software Engineering student passionate about **Artificial Intelligence, M
 
 ---
 
-<!-- ===================== LEARNING JOURNEY ===================== -->
+## 💡 Featured Projects
 
-## 🚀 My Learning Journey
-
-```mermaid
-flowchart TD
-    A["Python Programming"] --> B["Data Analysis"]
-    B --> C["Machine Learning"]
-    C --> D["Deep Learning"]
-    D --> E["NLP and Generative AI"]
-    E --> F["AI-Powered Applications"]
-
-    A --> G["Flutter and Dart"]
-    G --> H["Mobile App Development"]
-
-    F --> I["AI-Integrated Mobile Applications"]
-    H --> I
-
-    style A fill:#EAF4FF,stroke:#2878B5,color:#174A7E
-    style B fill:#EAF4FF,stroke:#2878B5,color:#174A7E
-    style C fill:#EAF4FF,stroke:#2878B5,color:#174A7E
-    style D fill:#EAF4FF,stroke:#2878B5,color:#174A7E
-    style E fill:#EAF4FF,stroke:#2878B5,color:#174A7E
-    style F fill:#DCEEFF,stroke:#2878B5,color:#174A7E
-    style G fill:#EAF4FF,stroke:#2878B5,color:#174A7E
-    style H fill:#EAF4FF,stroke:#2878B5,color:#174A7E
-    style I fill:#C7E2FF,stroke:#174A7E,color:#174A7E
-```
-
----
-
-## Featured Projects
-
-A selection of projects focused on AI, Machine Learning, Deep Learning, and Python application development.
+A selection of my work in Artificial Intelligence, Machine Learning, Deep Learning, and Python application development.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 AI Study Assistant
+<h3>
+<img src="https://img.shields.io/badge/AI_Study_Assistant-2878B5?style=for-the-badge" />
+</h3>
 
 An AI-powered learning platform that transforms educational YouTube videos into structured study resources.
 
@@ -162,16 +133,16 @@ An AI-powered learning platform that transforms educational YouTube videos into 
 
 `Python` `Whisper AI` `LLMs` `NLP` `Streamlit`
 
-<p>
 <a href="https://github.com/umerubab79/AI-Study-Assistant">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-2878B5?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-</p>
 
 </td>
 <td width="50%" valign="top">
 
-### 🏥 Healthcare Prediction System
+<h3>
+<img src="https://img.shields.io/badge/Healthcare_Prediction_System-2878B5?style=for-the-badge" />
+</h3>
 
 A machine learning-based application for disease prediction and healthcare data management.
 
@@ -185,18 +156,19 @@ A machine learning-based application for disease prediction and healthcare data 
 
 `Python` `Machine Learning` `Pandas` `Scikit-learn` `Streamlit`
 
-<p>
 <a href="https://github.com/umerubab79/healthcare-prediction-system">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-2878B5?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-</p>
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
-### ✍️ Handwritten Digit Recognition
+<h3>
+<img src="https://img.shields.io/badge/Handwritten_Digit_Recognition-2878B5?style=for-the-badge" />
+</h3>
 
 A deep learning application that recognizes handwritten digits using the MNIST dataset.
 
@@ -211,16 +183,16 @@ A deep learning application that recognizes handwritten digits using the MNIST d
 
 `Python` `TensorFlow` `Keras` `MNIST` `Streamlit`
 
-<p>
 <a href="https://github.com/umerubab79/CodeAlpha_Handwritten_Recognition">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-2878B5?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-</p>
 
 </td>
 <td width="50%" valign="top">
 
-### 🚗 Used Car Price Prediction
+<h3>
+<img src="https://img.shields.io/badge/Used_Car_Price_Prediction-2878B5?style=for-the-badge" />
+</h3>
 
 A machine learning application that estimates used car prices based on vehicle details and specifications.
 
@@ -234,11 +206,9 @@ A machine learning application that estimates used car prices based on vehicle d
 
 `Python` `Pandas` `NumPy` `Scikit-learn` `Streamlit`
 
-<p>
 <a href="https://github.com/umerubab79/old-car-price-prediction">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-2878B5?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-</p>
 
 </td>
 </tr>
@@ -253,6 +223,7 @@ A machine learning application that estimates used car prices based on vehicle d
 </div>
 
 ---
+
 
 ## Development Approach
 
