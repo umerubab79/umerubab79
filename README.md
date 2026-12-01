@@ -214,21 +214,25 @@ flowchart TD
 
 <!-- ================= GITHUB STATS ================= -->
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=umerubab79&show_icons=true&theme=default&hide_border=true&title_color=2878B5&icon_color=2878B5&text_color=444444" />
-
-<img width="49%" src="https://streak-stats.demolab.com/?user=umerubab79&theme=default&hide_border=true&ring=2878B5&fire=2878B5&currStreakLabel=2878B5" />
-
-<br/><br/>
-
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umerubab79&layout=compact&theme=default&hide_border=true&title_color=2878B5&text_color=444444" />
+<img src="https://streak-stats.demolab.com/?user=umerubab79&theme=default&hide_border=true" width="90%" alt="GitHub Streak" />
 
 </div>
 
 ---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+[![GitHub Profile](https://img.shields.io/badge/Explore-My_GitHub_Contributions-2878B5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/umerubab79)
+
+</div>
+
 
 <!-- ================= CONTRIBUTION GRAPH ================= -->
 
