@@ -1,5 +1,5 @@
 
-<!-- ================= HEADER ================= -->
+<!-- ===================== HEADER ===================== -->
 
 <div align="center">
 
@@ -7,60 +7,60 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=500&size=19&duration=3000&pause=1000&color=2878B5&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+Enthusiast;Python+%26+Machine+Learning+Developer;Exploring+Deep+Learning+%26+Generative+AI;Learning+Flutter+App+Development" />
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/umerubab79">
-<img src="https://komarev.com/ghpvc/?username=umerubab79&label=PROFILE+VIEWS&color=2878B5&style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=umerubab79&label=PROFILE+VIEWS&color=2878B5&style=flat-square" alt="Profile Views" />
 </a>
 
 </div>
 
 ---
 
-<!-- ================= ABOUT ME ================= -->
+<!-- ===================== ABOUT ME ===================== -->
 
 ## 👩‍💻 About Me
 
 Hi, I'm **Ume Rubab Memon**!
 
-I'm a Software Engineering student passionate about **Artificial Intelligence, Machine Learning, and Python development**. I enjoy transforming innovative ideas into practical software solutions.
+I'm a Software Engineering student passionate about **Artificial Intelligence, Machine Learning, and Python development**. I enjoy developing intelligent applications and transforming innovative ideas into practical software solutions.
 
 - 🔭 **Currently working on:** AI-powered applications and Machine Learning projects.
 - 👯 **Looking to collaborate on:** Python, AI/ML, and open-source projects.
-- 🤝 **Looking for help with:** Advanced AI/ML concepts, Deep Learning, and Flutter development.
+- 🤝 **Looking to improve:** Advanced AI/ML concepts, Deep Learning, and Flutter development.
 - 🌱 **Currently learning:** Flutter, Deep Learning, NLP, and Generative AI.
 - 💬 **Ask me about:** Python, Machine Learning, Streamlit, FastAPI, and AI-powered applications.
 - ⚡ **Fun fact:** I love turning innovative ideas into practical software solutions.
 
 ---
 
-<!-- ================= SOCIAL LINKS ================= -->
+<!-- ===================== SOCIAL LINKS ===================== -->
 
 ## 🌐 Connect With Me
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/ume-rubab-memon-79b828370/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
 <a href="https://github.com/umerubab79">
-<img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
 <a href="https://instagram.com/umerubab79">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
 </a>
 
 <a href="mailto:umerubab0854@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
 </div>
 
 ---
 
-<!-- ================= TECH STACK ================= -->
+<!-- ===================== TECH STACK ===================== -->
 
 ## 🛠️ Technical Skills
 
@@ -73,7 +73,7 @@ I'm a Software Engineering student passionate about **Artificial Intelligence, M
 <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
 </p>
 
-### AI, Machine Learning & Data Science
+### Artificial Intelligence & Machine Learning
 
 <p>
 <img src="https://img.shields.io/badge/Machine_Learning-2878B5?style=for-the-badge" />
@@ -88,7 +88,7 @@ I'm a Software Engineering student passionate about **Artificial Intelligence, M
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
 </p>
 
-### Frameworks & Development
+### Frameworks & Application Development
 
 <p>
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
@@ -109,8 +109,7 @@ I'm a Software Engineering student passionate about **Artificial Intelligence, M
 
 ---
 
-<!-- ================= LEARNING ROADMAP ================= -->
-
+<!-- ===================== LEARNING JOURNEY ===================== -->
 
 ## 🚀 My Learning Journey
 
@@ -119,11 +118,13 @@ flowchart TD
     A["Python Programming"] --> B["Data Analysis"]
     B --> C["Machine Learning"]
     C --> D["Deep Learning"]
-    D --> E["NLP & Generative AI"]
+    D --> E["NLP and Generative AI"]
     E --> F["AI-Powered Applications"]
-    A --> G["Flutter & Dart"]
+
+    A --> G["Flutter and Dart"]
     G --> H["Mobile App Development"]
-    F --> I["AI + Mobile Applications"]
+
+    F --> I["AI-Integrated Mobile Applications"]
     H --> I
 
     style A fill:#EAF4FF,stroke:#2878B5,color:#174A7E
@@ -137,31 +138,32 @@ flowchart TD
     style I fill:#C7E2FF,stroke:#174A7E,color:#174A7E
 ```
 
+---
 
-<!-- ================= PROJECTS ================= -->
+<!-- ===================== FEATURED PROJECTS ===================== -->
 
 ## 💡 Featured Projects
 
 ### 1. AI-Powered Healthcare Platform
 
-An intelligent healthcare application designed for disease prediction and healthcare data management.
+An intelligent healthcare platform designed for disease prediction and healthcare data management.
 
 - Machine Learning-based disease prediction.
 - Interactive healthcare dashboard.
-- Data management and visualization.
-- Integration of predictive models.
+- Healthcare data management and visualization.
+- Predictive model integration.
 
 **Technologies:** Python, Machine Learning, Streamlit, Database Technologies.
 
 ### 2. AI Study Assistant
 
-An AI-powered learning platform that converts educational YouTube videos into structured study materials.
+An AI-powered learning platform that transforms educational YouTube videos into structured study materials.
 
 - Video transcription using Whisper AI.
 - Automatic summaries and study notes.
 - AI-generated quizzes and flashcards.
 - Interactive AI chatbot.
-- PDF report generation.
+- Professional PDF report generation.
 
 **Technologies:** Python, Whisper AI, LLMs, NLP, Streamlit.
 
@@ -169,7 +171,7 @@ An AI-powered learning platform that converts educational YouTube videos into st
 
 A Deep Learning application that recognizes handwritten digits using the MNIST dataset.
 
-- Trained deep learning model.
+- Deep Learning model trained on MNIST.
 - Reported model accuracy of 99.04%.
 - Real-time digit prediction.
 - Confidence score visualization.
@@ -179,28 +181,36 @@ A Deep Learning application that recognizes handwritten digits using the MNIST d
 
 ### 4. Used Car Price Prediction
 
-An end-to-end Machine Learning application for predicting used car prices.
+An end-to-end Machine Learning application that predicts used car prices based on vehicle features.
 
-- Predicts estimated car prices.
-- Uses vehicle features such as year, mileage, fuel type and transmission.
+- Price prediction using vehicle information.
+- Features include year, present price, kilometers driven, fuel type, seller type, and transmission.
 - Interactive prediction interface.
 
 **Technologies:** Python, Pandas, NumPy, Scikit-learn, Streamlit.
 
 ---
 
-<!-- ================= PROJECT WORKFLOW ================= -->
+<!-- ===================== AI WORKFLOW ===================== -->
 
 ## 🔄 How I Build AI Applications
 
 ```mermaid
 flowchart TD
-    A["Problem Identification"] --> B["Data Collection"]
-    B --> C["Data Preprocessing"]
-    C --> D["Model Training"]
-    D --> E["Model Evaluation"]
-    E --> F["Application Development"]
-    F --> G["Testing & Deployment"]
+    A["Problem Identification"]
+    B["Data Collection"]
+    C["Data Preprocessing"]
+    D["Model Training"]
+    E["Model Evaluation"]
+    F["Application Development"]
+    G["Testing and Deployment"]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
 
     style A fill:#EAF4FF,stroke:#2878B5,color:#174A7E
     style B fill:#EAF4FF,stroke:#2878B5,color:#174A7E
@@ -211,15 +221,15 @@ flowchart TD
     style G fill:#C7E2FF,stroke:#174A7E,color:#174A7E
 ```
 
+---
 
-<!-- ================= GITHUB STATS ================= -->
-
+<!-- ===================== GITHUB STATISTICS ===================== -->
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=umerubab79&theme=default&hide_border=true" width="90%" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=umerubab79&theme=default&hide_border=true" width="90%" alt="GitHub Contribution Streak" />
 
 </div>
 
@@ -227,32 +237,32 @@ flowchart TD
 
 ## 📈 Contribution Activity
 
-<div align="center">
-
-[![GitHub Profile](https://img.shields.io/badge/Explore-My_GitHub_Contributions-2878B5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/umerubab79)
-
-</div>
-
-
-<!-- ================= CONTRIBUTION GRAPH ================= -->
-
-## 📈 Contribution Activity
+I continuously work on improving my programming skills, exploring new technologies, and developing practical projects.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=umerubab79&bg_color=ffffff&color=2878B5&line=2878B5&point=174A7E&area=true&hide_border=true" width="100%" />
+<a href="https://github.com/umerubab79?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE-MY_GITHUB_REPOSITORIES-2878B5?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub Repositories" />
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/umerubab79?tab=overview">
+**View My GitHub Profile and Contribution Calendar →**
+</a>
 
 </div>
 
 ---
 
-<!-- ================= CURRENT FOCUS ================= -->
+<!-- ===================== CURRENT FOCUS ===================== -->
 
 ## 🎯 Current Focus
 
-| Area | Focus |
+| Area | Current Focus |
 |:---|:---|
-| AI & ML | Building practical predictive applications |
+| Artificial Intelligence | Developing practical AI-powered applications |
+| Machine Learning | Building and evaluating predictive models |
 | Deep Learning | Exploring neural networks and model development |
 | NLP & Generative AI | Exploring intelligent language-based applications |
 | Flutter | Learning cross-platform mobile development |
@@ -260,13 +270,17 @@ flowchart TD
 
 ---
 
-<!-- ================= FOOTER ================= -->
+<!-- ===================== FOOTER ===================== -->
 
 <div align="center">
 
 ### 💙 Thanks for Visiting My Profile!
 
 **Learning • Building • Innovating**
+
+<br/>
+
+*Always curious. Always learning. Always building.*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFFFFF,50:DCEEFF,100:9CCBFF&height=100&section=footer" width="100%" />
 
