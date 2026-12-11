@@ -149,16 +149,6 @@ A machine learning application that estimates used vehicle prices based on vehic
 
 ---
 
-## GitHub Analytics
-
-<div align="center">
-
-<img width="75%" src="https://streak-stats.demolab.com?user=umerubab79&theme=default&hide_border=true&background=FFFDF8&ring=C49A6C&fire=BA7045&currStreakLabel=9A6B3F" />
-
-</div>
-
----
-
 ## Currently Exploring
 
 - Advanced Machine Learning & Deep Learning
